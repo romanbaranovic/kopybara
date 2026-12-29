@@ -6,6 +6,10 @@ A little bar for selected text on Linux.
 
 Select text with the mouse and a small bar of actions appears above it. For Linux on X11, made on Linux Mint Cinnamon.
 
+![The bar above selected text](screenshot.png)
+
+From the left: Copy, Search and Translate. The last three come from the optional examples below: fix mistakes and polish with Claude, and send to Vicinae.
+
 Every button is an extension, even Copy. Extensions use the PopClip format, so many simple ones from [PopClip-Extensions](https://github.com/pilotmoon/PopClip-Extensions) work unchanged.
 
 ## Privacy
