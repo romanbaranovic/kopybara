@@ -82,4 +82,6 @@ options:
     python3 -m unittest discover tests
     sh tests/live.sh    # needs Xephyr
 
+If Kopybara saves you a few clicks, you can [buy me a coffee](https://buymeacoffee.com/rombaran). ☕
+
 Not affiliated with PopClip. MIT license.
