@@ -1,0 +1,9 @@
+name: {en: Translate, sk: Preložiť}
+identifier: kopybara.translate
+icon: translate.svg
+url: https://translate.google.com/?sl=auto&tl={popclip option language}&op=translate&text=***
+options:
+- identifier: language
+  label: Translate to
+  type: string
+  default value: en

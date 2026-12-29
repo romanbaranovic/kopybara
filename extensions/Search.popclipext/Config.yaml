@@ -1,0 +1,9 @@
+name: {en: Search, sk: Hľadať}
+identifier: kopybara.search
+icon: search.svg
+url: https://{popclip option site}***
+options:
+- identifier: site
+  label: Search address
+  type: string
+  default value: www.google.com/search?q=

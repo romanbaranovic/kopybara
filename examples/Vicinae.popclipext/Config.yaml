@@ -1,0 +1,5 @@
+name: {en: Send to Vicinae, sk: Poslať do Vicinae}
+identifier: kopybara.vicinae
+description: Opens the Vicinae launcher with the selected text in its search field.
+icon: vicinae.svg
+shell script file: send.sh

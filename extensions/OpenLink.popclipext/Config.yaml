@@ -1,0 +1,5 @@
+name: {en: Open link, sk: Otvoriť odkaz}
+identifier: kopybara.open-link
+icon: link.svg
+requirements: [url]
+url: "***"

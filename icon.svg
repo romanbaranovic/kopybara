@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8e0d1"/><stop offset="1" stop-color="#4fae9c"/></linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b98556"/><stop offset="1" stop-color="#93623a"/></linearGradient>
+    <clipPath id="tile"><rect x="6" y="6" width="116" height="116" rx="27"/></clipPath>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="27" fill="url(#sky)"/>
+  <g clip-path="url(#tile)">
+    <!-- body -->
+    <path d="M-4 128V98C-4 78 14 68 36 68h26c12 0 18 12 20 26 2 13 8 22 16 34z" fill="#85572f"/>
+    <!-- head with the blunt muzzle -->
+    <path d="M30 78C30 60 42 51 60 51h20c10 0 17 4 23 9 6 5 9 11 9 20v5c0 11-7 17-18 17H58C40 102 30 94 30 78z" fill="url(#fur)"/>
+    <path d="M92 55.500c5 1.500 8 3 11 5.500 6 5 9 10 9 19v5c0 11-7 17-18 17h-6c-6-6-8-14-8-23 0-10 4-19 12-23.500z" fill="#7a4d2a" opacity=".55"/>
+    <!-- ears -->
+    <ellipse cx="43" cy="54" rx="8" ry="9" transform="rotate(-24 43 54)" fill="#7a4d2a"/>
+    <ellipse cx="44" cy="55" rx="4" ry="5" transform="rotate(-24 44 55)" fill="#5c3719"/>
+    <!-- calm eye, nostril, mouth, cheek -->
+    <path d="M63 70c3 3.600 9 3.600 12 0" fill="none" stroke="#2e1a0b" stroke-width="3.600" stroke-linecap="round"/>
+    <ellipse cx="103" cy="70" rx="2.600" ry="3.600" transform="rotate(-20 103 70)" fill="#2e1a0b"/>
+    <path d="M108 87c-5 4-12 5-18 2" fill="none" stroke="#2e1a0b" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="66" cy="83" rx="6.500" ry="4" fill="#e58f6b" opacity=".55"/>
+  </g>
+  <!-- the bar, resting on its head -->
+  <path d="M40 19h52a9 9 0 0 1 9 9v8a9 9 0 0 1-9 9H73l-7 7-7-7H40a9 9 0 0 1-9-9v-8a9 9 0 0 1 9-9z" fill="#222226"/>
+  <g fill="none" stroke="#fff" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="44" y="30" width="8" height="8" rx="2"/><path d="M41 34v-5a2 2 0 0 1 2-2h5"/>
+    <circle cx="65" cy="31" r="4.300"/><path d="M68.500 34.500l3 3"/>
+    <path d="M81 32h10M87 28l4 4-4 4"/>
+  </g>
+</svg>

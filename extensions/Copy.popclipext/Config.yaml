@@ -1,0 +1,4 @@
+name: {en: Copy, sk: Kopírovať}
+identifier: kopybara.copy
+icon: copy.svg
+before: copy

@@ -1,0 +1,17 @@
+name: {en: Claude writing, sk: Písanie s Claudom}
+identifier: kopybara.claude-writing
+description: Corrects or polishes the selected text with Claude Code and puts the result in its place.
+shell script file: write.sh
+after: paste-result
+options:
+- identifier: model
+  label: Claude model
+  type: string
+  default value: sonnet
+actions:
+- identifier: fix
+  title: {en: Fix mistakes, sk: Opraviť chyby}
+  icon: fix.svg
+- identifier: polish
+  title: {en: Polish, sk: Vylepšiť}
+  icon: polish.svg
